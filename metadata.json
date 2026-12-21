@@ -1,0 +1,6 @@
+{
+  "name": "Tilma — Real-Time English to Uzbek Voice Translator",
+  "description": "Real-time AI voice interpreter that listens to English speech, translates contextually into natural Uzbek, and streams speech directly to Bluetooth headphones.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
